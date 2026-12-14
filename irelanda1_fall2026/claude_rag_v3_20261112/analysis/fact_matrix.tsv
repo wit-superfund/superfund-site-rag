@@ -1,0 +1,46 @@
+site	question_id	flag	L2_gemma	run1	run2	run3	run4	run5	claude_hits
+MTD980717565	mining_history	1864	0	1	1	1	1	1	5/5
+MTD980717565	mining_history	gold	0	1	1	1	1	1	5/5
+MTD980717565	mining_history	silver	0	1	1	1	1	1	5/5
+MTD980717565	mining_history	copper	0	1	1	1	1	1	5/5
+MTD980717565	mining_history	upstream/Butte framing	0	1	1	1	1	1	5/5
+MTD980717565	responsible_companies	ARCO	1	1	1	1	1	1	5/5
+MTD980717565	responsible_companies	NorthWestern	1	1	1	1	1	1	5/5
+MTD980717565	responsible_companies	Anaconda	1	1	1	1	1	1	5/5
+MTD980717565	responsible_companies	merger link	1	1	1	1	1	1	5/5
+MTD980717565	responsible_companies	BP	1	1	1	1	1	1	5/5
+MTD980717565	human_health_harm	900 ug/L	1	1	1	1	1	1	5/5
+MTD980717565	human_health_harm	potable/drinking	1	1	1	1	1	1	5/5
+MTD980717565	human_health_harm	risk-vs-harm distinguished	0	0	1	0	0	1	2/5
+MTD980717565	human_health_harm	says 'documented harm' as fact	0	0	0	0	0	0	0/5
+MTD980717565	public_cleanup_concerns	Bandman Flats	1	1	1	1	1	1	5/5
+MTD980717565	public_cleanup_concerns	rail loading	1	1	1	1	1	1	5/5
+MTD980717565	public_cleanup_concerns	Opportunity Ponds	1	1	1	1	1	1	5/5
+MTD980717565	cleanup_plan_changes	4,029 comments	1	0	1	1	1	0	3/5
+MTD980717565	cleanup_plan_changes	ARCO proposal	1	1	1	1	1	1	5/5
+MTD980717565	cleanup_plan_changes	2003	0	1	1	1	1	1	5/5
+MTD980717565	cleanup_plan_changes	2004	0	1	1	1	0	1	4/5
+MTD980717565	cleanup_plan_changes	ROD	0	1	1	1	0	0	3/5
+MTD980717565	cleanup_plan_changes	full 2003->2004->ROD sequence	0	1	1	1	0	0	3/5
+COD983778432	mining_history	1870s	1	1	1	1	1	1	5/5
+COD983778432	mining_history	gold	1	1	1	1	1	1	5/5
+COD983778432	mining_history	silver/copper	1	1	1	1	1	1	5/5
+COD983778432	mining_history	heap-leach era (1984-92)	0	1	1	1	1	1	5/5
+COD983778432	responsible_companies	SCMCI	1	1	1	1	1	1	5/5
+COD983778432	responsible_companies	Galactic	1	1	1	1	1	1	5/5
+COD983778432	responsible_companies	Galactic parent of SCMCI	0	1	1	1	1	1	5/5
+COD983778432	responsible_companies	Asarco/AMC mentioned	1	1	1	1	1	1	5/5
+COD983778432	responsible_companies	AMC owned/operated ERROR	1	0	1	0	0	1	2/5
+COD983778432	human_health_harm	trespasser	1	1	1	1	1	1	5/5
+COD983778432	human_health_harm	lethality	1	1	1	1	1	1	5/5
+COD983778432	human_health_harm	'very low' likelihood	0	0	0	0	0	0	0/5
+COD983778432	human_health_harm	private wells	1	1	1	1	1	1	5/5
+COD983778432	human_health_harm	risk-vs-harm distinguished	0	1	1	1	0	0	3/5
+COD983778432	public_cleanup_concerns	mine pool	1	0	1	1	1	1	4/5
+COD983778432	public_cleanup_concerns	impoundment capacity	1	0	0	0	0	0	0/5
+COD983778432	public_cleanup_concerns	ROD-era comments (1994)	0	1	1	0	0	0	2/5
+COD983778432	public_cleanup_concerns	ESD-era comments (2004)	0	0	0	0	0	0	0/5
+COD983778432	cleanup_plan_changes	ESD	1	1	1	1	1	1	5/5
+COD983778432	cleanup_plan_changes	2003	1	1	1	1	1	1	5/5
+COD983778432	cleanup_plan_changes	funding	1	1	1	1	1	1	5/5
+COD983778432	cleanup_plan_changes	2001 site-wide ROD	0	1	1	1	1	1	5/5

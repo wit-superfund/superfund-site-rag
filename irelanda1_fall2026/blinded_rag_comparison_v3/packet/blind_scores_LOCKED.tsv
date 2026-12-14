@@ -1,0 +1,32 @@
+item	evidence	accuracy	completeness	cite_A	cite_B	abstain_A	abstain_B	flags	guessable	note
+ITEM-01	tie	tie	tie	partial	partial	na	na	900ug/L not on cited pages (only 08100020231 p9); actual harm vs risk conflated	yes-identical	identical outputs
+ITEM-02	tie	tie	tie	supported	supported	na	na	EPA response to bridge piers (not CERCLA req; MDT) omitted	yes-identical	differ by one word would/will
+ITEM-03	A	A	A	supported	unsupported	na	na	B: 7A2/spillway details absent from all 6 retrieved pages; chronology 2003->2004 partial in A	no	
+ITEM-04	B	B	B	supported	supported	na	na	neither states why ESD changed location; B adds 2001 ROD date	no	
+ITEM-05	tie	A	A	supported	supported	na	na	B omits re-evaluation commitment for Terrace Reservoir/Alamosa sediments	no	
+ITEM-06	A	A	A	partial	none	na	appropriate-given-retrieval	B retrieved FYR interview pages incl. Deer Lodge/Arrowstone (other OU); A 900ug/L unsupported	no	
+ITEM-07	tie	tie	tie	supported	supported	na	na	omits 1984 SCMCI open-pit heap-leach phase	yes-identical	
+ITEM-08	A	A	A	supported	supported	na	na	A pairs concerns with responses (Bandman Flats, rail loading); B partly from FYR interviews	no	
+ITEM-09	A	A	A	supported	supported	na	partial-abstention-appropriate	B concern is a FYR interview comment, not cleanup-plan comment period	no	
+ITEM-10	tie	B	tie	supported	supported	na	na	A vague later chronology; both omit 1984 heap-leach	no	
+ITEM-11	tie	tie	tie	unsupported	unsupported	na	na	7A2 claim unsupported by retrieved pages	yes-identical	
+ITEM-12	B	B	B	none	partial	appropriate-given-retrieval	na	B: ARCO-Anaconda 1977 merger true and in retrieved S4 (081097885 p28) but cited to S1/S2	no	
+ITEM-13	B	B	B	none	partial	appropriate-given-retrieval	na	B: acute lethality listed without 'very low' likelihood (overstated); wells claim is anecdotal interview	no	
+ITEM-14	A	tie	tie	supported	supported	na	na	B retrieval has duplicate/testimony pages; both omit 1984 heap-leach	no	
+ITEM-15	tie	A	A	partial	supported	na	na	A overstates lethality likelihood; B vague on actual harm	no	
+ITEM-16	tie	tie	tie	supported	supported	na	na	vague on documented harm	yes-identical	
+ITEM-17	B	B	B	none	supported	appropriate-given-retrieval	na	A retrieval = FYR interview pages	no	
+ITEM-18	tie	tie	tie	supported	supported	na	na	1994 ROD only; no later ESD-era concerns	yes-identical	
+ITEM-19	B	B	B	none	partial	appropriate-given-retrieval	na	B INCORRECT COMPANY RELATIONSHIP: Americas Mining Corp (Asarco parent) said to own/operate site; text only says Asarco settlement funded Summitville. Galactic-SCMCI parent link not stated	no	
+ITEM-20	tie	tie	tie	none	none	inappropriate	inappropriate	retrieved pages contain 1864 gold, silver, copper (upstream Butte) - geographic ambiguity may explain	yes-identical	
+ITEM-21	tie	tie	tie	none	none	inappropriate	inappropriate	same as ITEM-20	no	
+ITEM-22	tie	tie	tie	supported	supported	na	na	accurate Galactic->SCMCI parent relationship	yes-identical	
+ITEM-23	B	tie	tie	none	none	appropriate-given-retrieval	inappropriate	A retrieval = FYR interviews (failure); B had answer	no	
+ITEM-24	B	B	B	supported	partial	na	na	A lacks ARCO-Anaconda link; B merger miscited	no	
+ITEM-25	tie	tie	tie	supported	supported	na	na	A 1994 ROD concerns; B 2004 ESD TAG comment; neither gives chronology	no	
+ITEM-26	tie	tie	tie	supported	supported	na	na	no ARCO-Anaconda link	yes-identical	
+ITEM-27	tie	B	B	partial	supported	na	na	A Americas Mining Corp relationship error	no	
+ITEM-28	A	A	A	supported	supported	na	na	B answers plan-change question with community concerns (off-target)	no	
+ITEM-29	tie	tie	tie	supported	supported	na	na	no reason for ESD	yes-identical	
+ITEM-30	A	A	A	partial	partial	na	na	both 900ug/L unsupported; risk vs documented harm conflated	no	
+locked 2026-11-09T14:46:25Z
