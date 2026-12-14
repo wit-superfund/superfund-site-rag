@@ -1,0 +1,11 @@
+site	question_id	dispositions	chars_min	chars_median	chars_max	L2_chars	cited_source_sets	identical_cited_sets	mean_pairwise_jaccard	min_pairwise_jaccard	strip_cot_changed	strict_invalid	fallbacks	stop_reasons
+COD983778432	cleanup_plan_changes	accepted,accepted,accepted,accepted,accepted	722	759	829	357	{1,2,4} {1,4} {1,2,3,4,5,6} {1,2,4} {1,2,4}	False	0.57	0.45	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+COD983778432	human_health_harm	accepted,accepted,accepted,accepted,accepted	573	649	734	402	{4,5} {4,5} {3,4,5} {4,5} {2,4,5}	False	0.50	0.42	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+COD983778432	mining_history	accepted,accepted,accepted,accepted,accepted	434	512	516	237	{1,2,3,5,6} {1,2,3,5,6} {1,2,3,5} {1,2,3,5,6} {1,2,3,5,6}	False	0.87	0.79	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+COD983778432	public_cleanup_concerns	accepted,accepted,accepted,accepted,accepted	615	724	754	243	{1,3,4,5,6} {1,3,4,5,6} {1,3,5,6} {1,2,3,4,5,6} {1,2,3,4,5,6}	False	0.58	0.48	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+COD983778432	responsible_companies	accepted,accepted,accepted,accepted,accepted	529	581	711	283	{4,5} {4,5,6} {4,5,6} {4,5,6} {4,5}	False	0.55	0.44	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+MTD980717565	cleanup_plan_changes	accepted,accepted,accepted,accepted,accepted	717	718	797	345	{3,4,6} {3,4,6} {3,4,6} {3,6} {3,4,6}	False	0.67	0.55	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+MTD980717565	human_health_harm	accepted,accepted,accepted,accepted,accepted	533	544	626	367	{1,2,3,5} {1,2,3,5} {1,2,3,5} {1,2,3,5} {1,2,3,5}	True	0.62	0.52	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+MTD980717565	mining_history	accepted,accepted,accepted,accepted,accepted	424	460	511	11	{1,3} {1,3,4} {1,3,4} {1,3,4,6} {1,2,3}	False	0.51	0.44	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+MTD980717565	public_cleanup_concerns	accepted,accepted,accepted,accepted,accepted	662	699	779	314	{1,3,6} {1,3,5,6} {1,3,6} {1,3,6} {1,3,6}	False	0.78	0.66	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn
+MTD980717565	responsible_companies	accepted,accepted,accepted,accepted,accepted	536	542	602	344	{1,2,4} {2,4,5} {1,2,4} {1,2,4} {1,2,4}	False	0.69	0.53	0	0	0	end_turn,end_turn,end_turn,end_turn,end_turn

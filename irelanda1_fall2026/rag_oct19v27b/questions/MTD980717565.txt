@@ -1,0 +1,11 @@
+# MTD980717565: Q0-Q4 shared mining questions, Q5-Q9 site-specific (answer key: rag_aj_extra_questions_10-22-26.csv)
+When did mining begin at the site, and what was mined?
+Which companies are identified as responsible, and how were they connected to the mining?
+What harm to human health is documented, and who was affected?
+What concerns did the public raise about the cleanup plan, and how did EPA respond?
+How did the cleanup plan change over time, and why?
+How was arsenic contamination at Milltown first discovered?
+Where did the contaminated sediments behind Milltown Dam come from?
+How much contaminated sediment was removed from the reservoir, where was it disposed of, and when was the dam removed?
+When was the Record of Decision for the Milltown Reservoir Sediments Operable Unit signed?
+Which PFAS compounds (e.g., PFOA, PFOS) were detected at the site, and at what concentrations?

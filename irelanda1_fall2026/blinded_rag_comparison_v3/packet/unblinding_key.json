@@ -1,0 +1,242 @@
+{
+  "ITEM-01": {
+    "comparison": "verifier",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "human_health_harm",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-02": {
+    "comparison": "verifier",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "public_cleanup_concerns",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-03": {
+    "comparison": "bm25",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "cleanup_plan_changes",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-04": {
+    "comparison": "bm25",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "cleanup_plan_changes",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-05": {
+    "comparison": "bm25",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "public_cleanup_concerns",
+    "A": "L3",
+    "B": "L2"
+  },
+  "ITEM-06": {
+    "comparison": "embedding",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "human_health_harm",
+    "A": "L2",
+    "B": "I_pages"
+  },
+  "ITEM-07": {
+    "comparison": "verifier",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "mining_history",
+    "A": "L3",
+    "B": "L4"
+  },
+  "ITEM-08": {
+    "comparison": "bm25",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "public_cleanup_concerns",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-09": {
+    "comparison": "embedding",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "public_cleanup_concerns",
+    "A": "L2",
+    "B": "I_pages"
+  },
+  "ITEM-10": {
+    "comparison": "bm25",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "mining_history",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-11": {
+    "comparison": "verifier",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "cleanup_plan_changes",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-12": {
+    "comparison": "embedding",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "responsible_companies",
+    "A": "I_pages",
+    "B": "L2"
+  },
+  "ITEM-13": {
+    "comparison": "embedding",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "human_health_harm",
+    "A": "I_pages",
+    "B": "L2"
+  },
+  "ITEM-14": {
+    "comparison": "embedding",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "mining_history",
+    "A": "L2",
+    "B": "I_pages"
+  },
+  "ITEM-15": {
+    "comparison": "bm25",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "human_health_harm",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-16": {
+    "comparison": "verifier",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "human_health_harm",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-17": {
+    "comparison": "embedding",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "cleanup_plan_changes",
+    "A": "I_pages",
+    "B": "L2"
+  },
+  "ITEM-18": {
+    "comparison": "verifier",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "public_cleanup_concerns",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-19": {
+    "comparison": "embedding",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "responsible_companies",
+    "A": "I_pages",
+    "B": "L2"
+  },
+  "ITEM-20": {
+    "comparison": "verifier",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "mining_history",
+    "A": "L3",
+    "B": "L4"
+  },
+  "ITEM-21": {
+    "comparison": "bm25",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "mining_history",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-22": {
+    "comparison": "verifier",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "responsible_companies",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-23": {
+    "comparison": "embedding",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "mining_history",
+    "A": "I_pages",
+    "B": "L2"
+  },
+  "ITEM-24": {
+    "comparison": "bm25",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "responsible_companies",
+    "A": "L3",
+    "B": "L2"
+  },
+  "ITEM-25": {
+    "comparison": "embedding",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "public_cleanup_concerns",
+    "A": "L2",
+    "B": "I_pages"
+  },
+  "ITEM-26": {
+    "comparison": "verifier",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "responsible_companies",
+    "A": "L3",
+    "B": "L4"
+  },
+  "ITEM-27": {
+    "comparison": "bm25",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "responsible_companies",
+    "A": "L2",
+    "B": "L3"
+  },
+  "ITEM-28": {
+    "comparison": "embedding",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "cleanup_plan_changes",
+    "A": "L2",
+    "B": "I_pages"
+  },
+  "ITEM-29": {
+    "comparison": "verifier",
+    "site_key": "COD983778432",
+    "source": "pdf",
+    "question_id": "cleanup_plan_changes",
+    "A": "L4",
+    "B": "L3"
+  },
+  "ITEM-30": {
+    "comparison": "bm25",
+    "site_key": "MTD980717565",
+    "source": "pdf",
+    "question_id": "human_health_harm",
+    "A": "L2",
+    "B": "L3"
+  }
+}

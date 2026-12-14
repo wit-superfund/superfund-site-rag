@@ -1,0 +1,11 @@
+# MTD093291656: Q0-Q4 shared mining questions, Q5-Q9 site-specific (answer key: rag_aj_extra_questions_10-22-26.csv)
+When did mining begin at the site, and what was mined?
+Which companies are identified as responsible, and how were they connected to the mining?
+What harm to human health is documented, and who was affected?
+What concerns did the public raise about the cleanup plan, and how did EPA respond?
+How did the cleanup plan change over time, and why?
+What are the residential soil action levels for arsenic and lead in Anaconda, and what arsenic level applies to commercial properties?
+How did the residential cleanup criteria in the Community Soils Operable Unit change between the 1996 ROD and the 2013 ROD Amendment?
+In ATSDR's blood lead and urine arsenic exposure investigation in Anaconda, how many children under 7 had detectable blood lead, and what was the range?
+How tall is the Anaconda smelter stack, and when was it completed?
+Which PFAS compounds (e.g., PFOA, PFOS) were detected at the site, and at what concentrations?
